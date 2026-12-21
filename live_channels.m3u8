@@ -14,7 +14,7 @@ https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8
 #EXTINF:-1, ST-TV: Adult Swim
 https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1, ST-TV: AMC
-https://tvsen6.aynaott.com/sdgavberybaebyASDDFsgf/index.m3u8
+https://tvsen6.aynaott.com/sdgavberybaebyA/index.m3u8
 #EXTINF:-1, ST-TV: American Heroes Channel
 http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
 #EXTINF:-1, ST-TV: Animal Planet
@@ -105,8 +105,6 @@ http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
 https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
 #EXTINF:-1, ST-TV: E! Entertainment
 http://23.237.104.106:8080/USA_E/index.m3u8
-#EXTINF:-1, ST-TV: ESPN
-http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1, ST-TV: ESPN Deportes
 http://154.12.107.98:8000/play/a08s
 #EXTINF:-1, ST-TV: ESPN2
@@ -120,7 +118,7 @@ https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playl
 #EXTINF:-1, ST-TV: Food Network
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 #EXTINF:-1, ST-TV: Fox
-https://tvsen6.aynaott.com/fox5dfjusdruj/index.m3u8
+https://tvsen6.aynaott.com/fox5dfjusdAFadefg/index.m3u8
 #EXTINF:-1, ST-TV: Fox Business
 https://tvsen6.aynaott.com/foxbusinesszdhhdhd/index.m3u8
 #EXTINF:-1, ST-TV: Fox Sports 1
@@ -288,11 +286,11 @@ https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043
 #EXTINF:-1, ST-TV: The Nest
 https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
 #EXTINF:-1, ST-TV: The Travel Channel
-https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8
+https://tvsen6.aynaott.com/travelxpe5hsrt6/index.m3u8
 #EXTINF:-1, ST-TV: The Weather Channel
 https://db691j6te7mt4.cloudfront.net/out/v1/f65bdb9d5ac1498ba700027b5ca8a383/index.m3u8
 #EXTINF:-1, ST-TV: TLC
-https://tvsen6.aynaott.com/tlc_hd/index.m3u8
+https://tvsen6.aynaott.com/tlc_hdASETfbseht/index.m3u8
 #EXTINF:-1, ST-TV: TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1, ST-TV: TNT West
