@@ -124,7 +124,7 @@ http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 #EXTINF:-1, ST-TV: Fox
 http://23.237.104.27:8080/USA_FOX/index.m3u8
 #EXTINF:-1, ST-TV: Fox Business
-https://tvsen6.aynaott.com/foxbusinesszdhhdhd/index.m3u8
+https://tvsen6.aynaott.com/foxbusinesszdh/index.m3u8
 #EXTINF:-1, ST-TV: Fox Sports 1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 #EXTINF:-1, ST-TV: Fox Sports 2
@@ -171,8 +171,6 @@ https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/394.ts
 http://212.5.144.156:8080/id/index.m3u8
 #EXTINF:-1, ST-TV: ION TV
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/2cafedb5-9ec8-4103-a8d1-3c3a4aaf4ea3/1.m3u8
-#EXTINF:-1, ST-TV: Laff TV
-https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8
 #EXTINF:-1, ST-TV: Law & Crime
 https://a-cdn.klowdtv.com/live3/law_720p/playlist.m3u8
 #EXTINF:-1, ST-TV: Lifetime Movie Network
