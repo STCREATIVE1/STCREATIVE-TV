@@ -25,10 +25,16 @@ http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 https://tvsen6.aynaott.com/axs/index.m3u8
 #EXTINF:-1, ST-TV: BBC America
 http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
+#EXTINF:-1, ST-TV: BBC Four
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
 #EXTINF:-1, ST-TV: BBC News
 https://d3pxo1qcgzxtxs.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-linear-amc-hlsv3/11e5fc40-66ff-4670-a4c5-bacf24feb307/5.m3u8
-#EXTINF:-1, ST-TV: beIN Sports USA
-https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8
+#EXTINF:-1, ST-TV: BBC One
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
+#EXTINF:-1, ST-TV: BBC Three
+http://85.237.89.70:9590/uk-s/BBC-Three-HD/index.m3u8
+#EXTINF:-1, ST-TV: BBC Two
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
 #EXTINF:-1, ST-TV: beIN Sports XTRA
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1, ST-TV: Big Ten Network
@@ -55,6 +61,8 @@ https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/m
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
 #EXTINF:-1, ST-TV: CCTV-13
 http://74.91.26.218:82/live/cctv13hd.m3u8
+#EXTINF:-1, ST-TV: Channel 4 UK
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
 #EXTINF:-1, ST-TV: Charge!
 https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
 #EXTINF:-1, ST-TV: Cheddar
@@ -100,7 +108,9 @@ https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8
 #EXTINF:-1, ST-TV: Disney Channel
 http://212.5.144.156:8080/disney/index.m3u8
 #EXTINF:-1, ST-TV: Disney Junior
-https://tvsen5.aynaott.com/disney/index.m3u8
+http://85.237.89.70:9590/uk-s/Disney-Junior-HD/index.m3u8
+#EXTINF:-1, ST-TV: Disney XD
+http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
 #EXTINF:-1, ST-TV: DMAX
 http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
 #EXTINF:-1, ST-TV: DW News
@@ -117,6 +127,8 @@ http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 #EXTINF:-1, ST-TV: Euronews
 https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
+#EXTINF:-1, ST-TV: Eurovision Sport
+https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
 #EXTINF:-1, ST-TV: FloRacing 24/7
 https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1, ST-TV: Food Network
@@ -171,6 +183,8 @@ https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/394.ts
 http://212.5.144.156:8080/id/index.m3u8
 #EXTINF:-1, ST-TV: ION TV
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/2cafedb5-9ec8-4103-a8d1-3c3a4aaf4ea3/1.m3u8
+#EXTINF:-1, ST-TV: ITV1
+http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
 #EXTINF:-1, ST-TV: Law & Crime
 https://a-cdn.klowdtv.com/live3/law_720p/playlist.m3u8
 #EXTINF:-1, ST-TV: Lifetime Movie Network
@@ -259,6 +273,24 @@ http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
 http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
 #EXTINF:-1, ST-TV: Sky News
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/843b9d8c-6622-4872-a404-87fbbf02c829/4.m3u8
+#EXTINF:-1, ST-TV: Sky Sports Action
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94380001.ts
+#EXTINF:-1, ST-TV: Sky Sports Cricket
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94390001.ts
+#EXTINF:-1, ST-TV: Sky Sports Football
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94410001.ts
+#EXTINF:-1, ST-TV: Sky Sports Golf
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94420001.ts
+#EXTINF:-1, ST-TV: Sky Sports Main Event
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94430001.ts
+#EXTINF:-1, ST-TV: Sky Sports Mix
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94440001.ts
+#EXTINF:-1, ST-TV: Sky Sports Premier League
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94460001.ts
+#EXTINF:-1, ST-TV: Sky Sports Racing
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94470001.ts
+#EXTINF:-1, ST-TV: Sky Sports Tennis
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94480001.ts
 #EXTINF:-1, ST-TV: Spectrum News+
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/589e9668-62d2-4ace-b695-14ea749d4ec0/2.m3u8
 #EXTINF:-1, ST-TV: Starz
@@ -293,6 +325,14 @@ https://db691j6te7mt4.cloudfront.net/out/v1/f65bdb9d5ac1498ba700027b5ca8a383/ind
 https://tvsen6.aynaott.com/tlc_hdASETfbse/index.m3u8
 #EXTINF:-1, ST-TV: TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
+#EXTINF:-1, ST-TV: TNT Sports 1
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94500001.ts
+#EXTINF:-1, ST-TV: TNT Sports 2
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94510001.ts
+#EXTINF:-1, ST-TV: TNT Sports 3
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94520001.ts
+#EXTINF:-1, ST-TV: TNT Sports 4
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94530001.ts
 #EXTINF:-1, ST-TV: TNT West
 https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1, ST-TV: truTV
